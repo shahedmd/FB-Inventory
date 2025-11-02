@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473620129823",
+    "project_id": "fair-bangla-inventory",
+    "storage_bucket": "fair-bangla-inventory.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473620129823:android:830641e4b8710201dc4d2a",
+        "android_client_info": {
+          "package_name": "com.example.fair_bangla_inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkcNlwYEOUmS9SLeJj2Nv1C4m5ctJtlrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
